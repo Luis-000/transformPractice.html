@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+}
+
+.boxes{
+    float: left;
+}
+
+.box{
+        width: 250px;
+        height: 250px;
+        border: 5px solid;
+        font-size: 13em;
+        text-align: center;
+
+        transform: translateX(100px) rotateZ(45deg) scale(0.5);
+
+}
+
+img{
+    transform: translateX(100%) rotateZ(180deg) scale(0.5);
+}
+
+#box1{
+
+        background-color: hsl(84, 100%, 83%);
+}
+#box2{
+
+    background-color: hsl(0, 79%, 72%);
+}
+#box3{
+
+    background-color: hsl(195, 53%, 79%);
+}
